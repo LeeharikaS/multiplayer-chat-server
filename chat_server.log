@@ -1,0 +1,16 @@
+2025-10-15 01:38:38,045 - INFO - Server started on localhost:12345
+2025-10-15 01:38:38,045 - INFO - Server is running and accepting connections...
+2025-10-15 01:40:20,821 - INFO - Server shutdown requested
+2025-10-15 01:40:20,824 - INFO - Shutting down server...
+2025-10-15 01:40:20,826 - INFO - Server shutdown complete
+2025-10-15 12:02:36,299 - INFO - Server started on localhost:12345
+2025-10-15 12:02:36,299 - INFO - Server is running and accepting connections...
+2025-10-15 12:03:03,751 - INFO - Server shutdown requested
+2025-10-15 12:03:03,753 - INFO - Shutting down server...
+2025-10-15 12:03:03,755 - INFO - Server shutdown complete
+2025-10-15 12:05:07,777 - INFO - Server started on localhost:12345
+2025-10-15 12:05:07,778 - INFO - Server is running and accepting connections...
+2025-10-15 12:06:15,741 - INFO - New connection: Alice from ('127.0.0.1', 50252)
+2025-10-15 12:11:21,173 - INFO - New connection: Bob from ('127.0.0.1', 50289)
+2025-10-15 12:12:53,226 - INFO - New connection: Charlie from ('127.0.0.1', 50296)
+2025-10-15 12:18:57,830 - INFO - New connection: Danielle from ('127.0.0.1', 50337)
